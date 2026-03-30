@@ -1,0 +1,2 @@
+Adafruit CircuitPython 7.2.0-alpha.2-18-gab037bd21 on 2022-02-21; DARE SRP Flightcomputer with rp2040
+Board ID:dare_srp_rp2040
